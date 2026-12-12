@@ -1,0 +1,13 @@
+{
+  "name": "hr-risk-review",
+  "displayName": "HR Risk Review",
+  "version": "0.1.0",
+  "description": "Review aggregate HR indicators and draft privacy-conscious workforce reports in Markdown.",
+  "author": {
+    "name": "tbvjvsladla",
+    "url": "https://github.com/tbvjvsladla"
+  },
+  "homepage": "https://github.com/tbvjvsladla/hr-risk-skill/tree/main/community",
+  "repository": "https://github.com/tbvjvsladla/hr-risk-skill",
+  "license": "MIT"
+}
