@@ -1,0 +1,17 @@
+{
+  "name": "hr-plugin",
+  "displayName": "HR Risk Dashboard",
+  "version": "0.1.1",
+  "description": "인사 엑셀을 분석해 퇴직 위험 참고 지표와 담당자용·공유용 대시보드를 생성합니다.",
+  "author": {
+    "name": "tbvjvsladla",
+    "url": "https://github.com/tbvjvsladla"
+  },
+  "homepage": "https://github.com/tbvjvsladla/hr-risk-skill#readme",
+  "repository": "https://github.com/tbvjvsladla/hr-risk-skill",
+  "skills": [
+    "./skills/hr-risk-analysis",
+    "./skills/hr-risk-dashboard"
+  ],
+  "license": "MIT"
+}

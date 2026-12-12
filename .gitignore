@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.xlsx
+*.xlsm
+data/
+goal/
+output/
+results.json
+dashboard.html
+dashboard_share.html

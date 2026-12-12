@@ -1,0 +1,14 @@
+{
+  "name": "hr-risk-skill",
+  "owner": {
+    "name": "tbvjvsladla"
+  },
+  "description": "인사 데이터 분석 및 대시보드 플러그인 카탈로그",
+  "plugins": [
+    {
+      "name": "hr-plugin",
+      "source": "./",
+      "description": "인사 엑셀을 분석해 퇴직 위험 참고 지표와 담당자용·공유용 대시보드를 생성합니다."
+    }
+  ]
+}
