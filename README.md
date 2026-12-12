@@ -4,16 +4,46 @@
 
 ## 설치
 
-Claude Code에서 공개 마켓플레이스를 추가합니다.
+두 가지 설치 경로가 있습니다. 용도에 맞는 쪽을 고르세요.
+
+| 구분 | 커뮤니티판 | 전체 기능판 |
+| --- | --- | --- |
+| 표시 이름 / ID | HR Risk Review / `hr-risk-review` | HR Risk Dashboard / `hr-plugin` |
+| 설치 위치 | Claude 공식 디렉터리 | 이 GitHub 저장소(Claude Code 마켓플레이스) |
+| 용도 | 개인 식별 정보 없는 조직 단위 집계 검토, Markdown 공유 요약 | 엑셀 자동 분석, 담당자용·공유용 HTML 대시보드 |
+| 스크립트·엑셀 자동 분석·HTML 자동 생성 | 포함하지 않음 | 포함 |
+
+### 1. 커뮤니티판 (Claude 공식 디렉터리)
+
+Claude 공식 디렉터리에 등록된 **HR Risk Review**입니다. 소스는 이 저장소의 [`community/README.md`](community/README.md)에서 확인할 수 있습니다.
+
+1. Claude 웹 또는 데스크톱 앱에서 [claude.ai/customize](https://claude.ai/customize)로 이동합니다.
+2. **플러그인 → 둘러보기(Discover)** 에서 `HR Risk Review`를 검색합니다.
+3. **추가(Add)** 를 누릅니다.
+
+같은 Claude 계정으로 로그인한 Claude Code에도 동기화됩니다. 디렉터리 이용 방법은 [공식 안내](https://support.claude.com/en/articles/14328846-browse-skills-connectors-and-plugins-in-one-directory)를 참고하세요.
+
+### 2. 전체 기능판 (Claude Code)
+
+터미널에서 마켓플레이스를 추가하고 플러그인을 설치합니다.
+
+```bash
+claude plugin marketplace add tbvjvsladla/hr-risk-skill
+claude plugin install hr-plugin@hr-risk-skill
+```
+
+Claude Code 대화창에서는 같은 동작을 슬래시 명령으로도 실행할 수 있습니다.
 
 ```text
 /plugin marketplace add https://github.com/tbvjvsladla/hr-risk-skill.git
 /plugin install hr-plugin@hr-risk-skill
 ```
 
+현재 버전은 0.1.1이며 [릴리스 노트](https://github.com/tbvjvsladla/hr-risk-skill/releases/tag/hr-plugin--v0.1.1)에서 확인할 수 있습니다.
+
 Python 3이 필요합니다. 엑셀을 다룰 때는 실행할 파이썬 환경에 `openpyxl`을 미리 준비하세요. 원본 엑셀을 연결하지 않고 `results.json`으로 대시보드를 만들 때는 표준 라이브러리만 사용합니다.
 
-## 제공 기능
+## 제공 기능 (전체 기능판)
 
 | 스킬 | 결과 |
 | --- | --- |
